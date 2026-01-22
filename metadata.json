@@ -1,0 +1,8 @@
+{
+  "name": "Video2Prompt Analyzer",
+  "description": "A sophisticated AI-powered tool that analyzes video content and generates high-fidelity prompts for creative AI generation, scene descriptions, and metadata extraction.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
